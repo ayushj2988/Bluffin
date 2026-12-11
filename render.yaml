@@ -1,0 +1,19 @@
+# Render Blueprint: New > Blueprint > pick this repo. Everything below is read from here.
+services:
+  - type: web
+    name: imposter
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      # Voice chat (optional). Paste these three in the Render dashboard; see README.
+      - key: LIVEKIT_URL
+        sync: false
+      - key: LIVEKIT_API_KEY
+        sync: false
+      - key: LIVEKIT_API_SECRET
+        sync: false

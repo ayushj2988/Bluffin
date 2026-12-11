@@ -1,0 +1,30 @@
+:root {
+  color-scheme: dark;
+
+  /* palette (from the brief) */
+  --night: #0a1030;
+  --navy: #121c46;
+  --panel: #17255a;
+  --edge: #060a1e;
+  --cream: #f6ead0;
+  --mute: #9aa6d4;
+  --coral: #ff6b4a;
+  --coral-dark: #b8381f;
+  --teal: #3fd0b4;
+  --gold: #f2c14e;
+
+  /* shades the prototype uses for inset highlights and states */
+  --panel-hi: #2a3d86;
+  --navy-hi: #22346f;
+  --panel-lo: #0f1a42;
+  --slate: #3a477f;
+  --slate-lo: #232e5c;
+  --coral-hi: #ff7d5f;
+  --coral-pale: #ffb09c;
+  --coral-text: #ff9c86;
+  --hover-panel: #1e2f6c;
+  --ph: #5c6aa0;
+
+  --disp: 'Fredoka Variable', 'Fredoka', 'Trebuchet MS', system-ui, sans-serif;
+  --pix: 'Silkscreen', 'Courier New', monospace;
+}
