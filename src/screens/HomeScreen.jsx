@@ -6,7 +6,7 @@ export default function HomeScreen({ onCreate, onJoin }) {
   return (
     <section className="screen" aria-labelledby="home-title">
       <h1 className="logo" id="home-title">
-        IMPOSTER
+        Bluffin
       </h1>
       <p className="tag-line">One word. One liar. Talk it out and find who is faking.</p>
       <div className="home-crew" aria-hidden="true">
