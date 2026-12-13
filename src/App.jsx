@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import { Notice, PixelButton, SceneBackground } from './components';
 import { PHASES } from './game/constants';
 import { describeError } from './services/errors';
 import { RoomProvider, useRoom } from './hooks/useRoom';
