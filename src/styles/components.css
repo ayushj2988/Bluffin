@@ -135,7 +135,51 @@
 .notice .msg {
   flex: 1 1 200px;
 }
-
+/* voice notice: small "i" button at the top of every screen */
+.infobar {
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+.infobtn {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: var(--navy);
+  color: var(--cream);
+  border: 4px solid var(--edge);
+  box-shadow: 0 4px 0 var(--edge);
+  cursor: pointer;
+}
+.infobtn:active {
+  transform: translateY(4px);
+  box-shadow: none;
+}
+.infobtn[aria-expanded='true'] {
+  background: var(--panel);
+}
+.infodot {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 12px;
+  height: 12px;
+  background: var(--gold);
+  border: 2px solid var(--edge);
+}
+.infopanel {
+  width: 100%;
+}
+.infolink {
+  color: var(--teal);
+  font-weight: 700;
+}
 /* room code */
 .code {
   display: flex;

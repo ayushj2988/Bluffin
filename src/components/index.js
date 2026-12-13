@@ -13,3 +13,4 @@ export { default as SceneBackground } from './SceneBackground';
 export { default as Sprite } from './Sprite';
 export { default as Tag } from './Tag';
 export { default as Timer } from './Timer';
+export { default as InfoNotice } from './InfoNotice';

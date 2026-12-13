@@ -6,6 +6,7 @@ import { RoomProvider, useRoom } from './hooks/useRoom';
 import { VoiceProvider } from './hooks/useVoice';
 import { DiscussionScreen, HomeScreen, JoinCreateScreen, LobbyScreen, ResultsScreen, RoleScreen, VotingScreen } from './screens';
 import DevSwitcher from './dev/DevSwitcher';
+import { InfoNotice, Notice, PixelButton, SceneBackground } from './components';
 
 const HOME = { name: 'home', mode: 'create' };
 
@@ -22,7 +23,7 @@ function Shell() {
     stageRef.current?.focus({ preventScroll: true });
   }, [screenKey]);
 
-  // Once in a room, leaving returns to Home, not to the last form.
+  // Once in a room, leaving returns to Home, not to the last form. stage
   useEffect(() => {
     if (status === 'in') setView(HOME);
   }, [status]);
@@ -71,6 +72,7 @@ function Shell() {
     <>
       <SceneBackground />
       <main className="stage" ref={stageRef} tabIndex={-1}>
+         <InfoNotice />
         {!online && status !== 'booting' && status !== 'error' ? (
           <Notice tone="info">Reconnecting...</Notice>
         ) : null}
