@@ -18,6 +18,7 @@
     "livekit-server-sdk": "^2.20.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "react-snowfall": "^2.4.0",
     "ws": "^8.23.2"
   },
   "devDependencies": {

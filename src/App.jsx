@@ -6,6 +6,7 @@ import { VoiceProvider } from './hooks/useVoice';
 import { DiscussionScreen, HomeScreen, JoinCreateScreen, LobbyScreen, ResultsScreen, RoleScreen, VotingScreen } from './screens';
 import DevSwitcher from './dev/DevSwitcher';
 import { InfoNotice, Notice, PixelButton, SceneBackground } from './components';
+import Snowfall from 'react-snowfall';
 
 const HOME = { name: 'home', mode: 'create' };
 
@@ -70,6 +71,11 @@ function Shell() {
   return (
     <>
       <SceneBackground />
+      <div style={{ height: '100vh', width: '100vw', background: '#1a202c', position: 'relative' }}>
+        <Snowfall 
+        color="#ffffff" 
+        snowflakeCount={150} 
+      />
       <main className="stage" ref={stageRef} tabIndex={-1}>
          <InfoNotice />
         {!online && status !== 'booting' && status !== 'error' ? (
@@ -78,6 +84,7 @@ function Shell() {
         {screen}
       </main>
       {import.meta.env.DEV ? <DevSwitcher view={view} onView={setView} /> : null}
+      </div>
     </>
   );
 }
